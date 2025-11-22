@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Solar Panel Project</title>
+<style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #e9f5ec; /* very light green */
+            margin: 0;
+            padding: 0;
+        }
+
+          section {
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #0057b7; 
+            margin-top: 0;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-left: 6px solid #2e7d32; 
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            margin-bottom: 30px;
+        }
+
+       footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+header {
+    background: #28a745;
+    color: white;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 0.5rem;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    display: block;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #218838;
+    border-radius: 4px;
+}
+.pop {
+  transition: transform 0.2s ease-in-out;
+}
+
+.pop:hover {
+  transform: scale(1.05); 
+}
+.slide-right {
+  transform: translateX(-40px);
+  opacity: 0;
+  animation: slideRight 0.5s ease-out forwards;
+}
+
+@keyframes slideRight {
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.slide-up {
+  transform: translateY(20px);
+  opacity: 0;
+  animation: slideUp 0.5s ease forwards;
+}
+
+@keyframes slideUp {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+
+    </style>
+</head>
+  <header class="slide-right" >
+        <h1>☀️ Solar Panel Project Created by Students</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="investorrelation.html">Investor Relations</a></li>
+                <li><a href="customerservice.html">Customer Service</a></li>
+                <li><a href="sdgrelation.html">SDG Relation</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="contactus.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="slide-up" >
+        <div class="card , pop">
+            <h2>Who We Are</h2>
+            <p>
+                We are a group of students passionate about renewable energy and environmental 
+                protection. Our goal is to learn how solar power can help solve real-world 
+                energy challenges.
+            </p>
+        </div>
+        <div class="card , pop">
+            <h2>Our Project</h2>
+            <p>
+                This Solar Panel Project explores how sunlight can be converted into useful 
+                electricity. We researched solar technology, built small working models, and 
+                designed this website to share our learning experience.
+            </p>
+        </div>
+        <div class="card , pop">
+            <h2>Our Mission</h2>
+            <p>
+                • Promote the use of green, clean energy<br>
+                • Apply scientific and technical skills through real projects<br>
+                • Inspire others to adopt renewable energy sources<br>
+                • Support a more sustainable future for our planet
+            </p>
+        </div>
+        <div class="card , pop	">
+            <h2>Why Solar Energy?</h2>
+            <p>
+                Solar energy is renewable, widely available, and reduces pollution. It helps 
+                save money and protects our environment. Through this project, we aim to raise 
+                awareness and encourage more people to choose eco-friendly energy solutions.
+            </p>
+        </div>
+    </section>
+  <footer>
+        <p>&copy; 2025 Solar Installation Guide | Powered by the Sun</p>
+    </footer>
+
+</body>
+</html>
